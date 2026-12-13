@@ -1,0 +1,5 @@
+com\subtracker\service\RenewalAlertServiceTest.class
+com\subtracker\service\BillingCalculatorServiceTest.class
+com\subtracker\service\DataPortabilityAndRepositoryTest.class
+com\subtracker\util\ValidationUtilsTest.class
+com\subtracker\util\DateUtilsTest.class
